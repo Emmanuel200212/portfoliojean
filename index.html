@@ -1,0 +1,443 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#F7F5F0">
+  <meta name="description" content="Portfolio d'architecture : conception de bâtiments, plans architecturaux et aménagement des espaces.">
+  <title>Architecte Junior | Portfolio Architecture</title>
+
+  <!-- Typographies -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <!-- Navigation -->
+  <header class="header" id="haut" href="#haut">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a class="logo" href="#" aria-label="Accueil, portfolio architecture">
+        <span class="logo-mark">JL<span>.</span></span>
+        <span class="logo-text">ARCHITECTURE<small>PORTFOLIO 2026</small></span>
+        <!-- <img src="logo LocaConakry.png" alt="logo-porfoliojeanlouislamou" class="logo" height="10px" width="10px"> -->
+      </a>
+
+      <button class="menu-toggle" aria-label="Ouvrir le menu"
+        aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#">Accueil</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="nav-cta" href="#contact">Discutons de votre projet ↗</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <!-- Accueil -->
+    <section class="hero section-padding">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> ARCHITECTURE · CONCEPTION · BÂTIMENT</p>
+
+          <h1>Concevoir des espaces.<br>Imaginer <span>l’avenir.</span></h1>
+
+          <p class="hero-description">
+            Architecte passionné par la conception architecturale,
+            l’esthétique des bâtiments et la création d’espaces fonctionnels
+            et durables.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-dark" href="#projets">Découvrir mes projets <span>↗</span></a>
+            <!-- Remplacer CV.pdf par le nom de votre véritable CV -->
+            <a class="button button-outline" href="CV.pdf" download>Télécharger mon CV ↓</a>
+          </div>
+
+          <div class="hero-meta">
+            <span>01 / 04</span>
+            <span>CONCEVOIR AVEC INTENTION</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <!-- <img
+            src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
+            alt="Maison contemporaine aux lignes épurées et aux grandes baies vitrées"
+            fetchpriority="high"
+          > -->
+          <img
+            src="projet3.jpg"
+            alt="Maison contemporaine aux lignes épurées et aux grandes baies vitrées"
+            fetchpriority="high"
+          >
+          <div class="image-caption">
+            <span>01 — ARCHITECTURE CONTEMPORAINE</span>
+            <span>Forme · Lumière · Matière</span>
+          </div>
+          <!-- <div class="vertical-note">ARCHITECTURE & DESIGN — 2026</div> -->
+        </div>
+      </div>
+      <div class="hero-bottom-line"></div>
+    </section>
+
+    <!-- À propos -->
+    <section class="about section-padding" id="apropos">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">01 — À PROPOS</p>
+          <h2>Donner du sens<br>à <span>chaque espace.</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-note">
+            <span class="note-number">A / 01</span>
+            <p>
+              Une architecture réfléchie commence par l’écoute,
+              se développe par la conception et prend vie dans le détail.
+            </p>
+            <div class="drawing-lines" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <p class="lead">
+              Je suis <strong>Jean Louis Lamou</strong>, architecte
+              intéressé par l’architecture contemporaine, la construction
+              et l’aménagement des espaces.
+            </p>
+            <p>
+              Ma démarche consiste à rechercher un équilibre entre esthétique,
+              fonctionnalité et contraintes techniques. Je souhaite développer
+              mes compétences au contact de professionnels et contribuer à des
+              projets adaptés aux besoins des utilisateurs et à leur environnement.
+            </p>
+
+            <div class="profile-details">
+              <div><span>Nom</span><strong>LAMOU JEAN LOUIS</strong></div>
+              <div><span>Formation</span><strong>Architecture</strong></div>
+              <div><span>Localisation</span><strong>Conakry, Guinée</strong></div>
+              <div><span>Profil</span><strong>Architecte</strong></div>
+              <div><span>Intérêts</span><strong>Conception · Bâtiment · 3D</strong></div>
+              <div><span>Disponibilité</span><strong> Emploi,Collaboration,Plan </strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projets -->
+    <section class="projects section-padding" id="projets">
+      <div class="container">
+        <div class="section-heading heading-row">
+          <div>
+            <p class="eyebrow">02 — SÉLECTION DE PROJETS</p>
+            <h2>Explorer les <span>possibilités.</span></h2>
+          </div>
+          <p class="heading-description">
+            Une sélection de références visuelles et de projets de démonstration.
+            Remplacez-les par vos propres travaux pour présenter votre portfolio.
+          </p>
+        </div>
+
+        <div class="project-grid">
+          <!-- Projet 1 -->
+          <article class="project-card">
+            <a class="project-image" href="#contact" aria-label="Discuter du projet Maison Horizon">
+              <img loading="lazy"
+                src="projet1.jpg"
+                alt="Maison individuelle contemporaine avec terrasse et jardin">
+              <span class="project-number">01</span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-info">
+              <div><p class="project-category">RÉSIDENTIEL · CONCEPT</p>
+                <h3>Maison Horizon</h3></div>
+              <span class="project-year">2026</span>
+            </div>
+            <p class="project-description">
+              Concept de maison individuelle privilégiant la lumière naturelle,
+              l’ouverture sur le jardin et la simplicité des volumes.
+            </p>
+            <p class="demo-label">Projet de démonstration — non réalisé</p>
+          </article>
+
+          <!-- Projet 2 -->
+          <article class="project-card">
+            <a class="project-image" href="#contact" aria-label="Discuter du projet Résidence Ligne">
+              <img loading="lazy"
+                src="projet2.jpg"
+                alt="Architecture résidentielle moderne aux formes géométriques">
+              <span class="project-number">02</span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-info">
+              <div><p class="project-category">LOGEMENT · CONCEPT</p>
+                <h3>Projet ecologique avec bambou</h3></div>
+              <span class="project-year">2026</span>
+            </div>
+            <p class="project-description">
+              Réflexion conceptuelle sur des volumes résidentiels,
+              la circulation et l’intégration dans le tissu urbain.
+            </p>
+            <p class="demo-label">Projet de démonstration — non réalisé</p>
+          </article>
+
+          <!-- Projet 3 -->
+          <article class="project-card">
+            <a class="project-image" href="#contact" aria-label="Discuter du projet Atelier 27">
+              <img loading="lazy"
+                src="projet3.jpg"
+                alt="Immeuble professionnel contemporain en verre et béton">
+              <span class="project-number">03</span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-info">
+              <div><p class="project-category">TERTIAIRE · CONCEPT</p>
+                <h3>Atelier 27</h3></div>
+              <span class="project-year">2026</span>
+            </div>
+            <p class="project-description">
+              Proposition de bâtiment professionnel mettant en valeur
+              la clarté des façades et la lisibilité des accès.
+            </p>
+            <p class="demo-label">Projet de démonstration — non réalisé</p>
+          </article>
+
+          <!-- Projet 4 -->
+          <article class="project-card">
+            <a class="project-image" href="#contact" aria-label="Discuter du projet Intérieur Calme">
+              <img loading="lazy"
+                <!--src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=80"
+                src="projet4.jpg"
+                alt="Intérieur contemporain avec mobilier sobre et matériaux naturels">
+              <span class="project-number">04</span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-info">
+              <div><p class="project-category">INTÉRIEUR · CONCEPT</p>
+                <h3>Intérieur Calme</h3></div>
+              <span class="project-year">2026</span>
+            </div>
+            <p class="project-description">
+              Étude d’aménagement intérieur fondée sur les matières naturelles,
+              les proportions et le confort quotidien.
+            </p>
+            <p class="demo-label">Projet de démonstration — non réalisé</p>
+          </article>
+          <!-- Projet 5 -->
+          <article class="project-card">
+            <a class="project-image" href="#contact" aria-label="Discuter du projet Intérieur Calme">
+              <img loading="lazy"
+                <!--src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=80"
+                src="projet5.jpg"
+                alt="Intérieur contemporain avec mobilier sobre et matériaux naturels">
+              <span class="project-number">04</span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-info">
+              <div><p class="project-category">INTÉRIEUR · CONCEPT</p>
+                <h3>Intérieur Calme</h3></div>
+              <span class="project-year">2026</span>
+            </div>
+            <p class="project-description">
+              Étude d’aménagement intérieur fondée sur les matières naturelles,
+              les proportions et le confort quotidien.
+            </p>
+            <p class="demo-label">Projet de démonstration — non réalisé</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compétences -->
+    <section class="skills section-padding" id="competences">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">03 — SAVOIR-FAIRE</p>
+          <h2>Des idées aux <span>solutions.</span></h2>
+          <p class="section-intro">
+            Domaines de compétence à adapter selon votre formation,
+            vos expériences et votre niveau réel.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-item">
+            <span class="skill-index">01</span>
+            <div><h3>Conception architecturale</h3>
+              <p>Organisation des volumes, réflexion spatiale et premières intentions de projet.</p></div>
+            <span class="skill-symbol" aria-hidden="true">⌑</span>
+          </article>
+          <article class="skill-item">
+            <span class="skill-index">02</span>
+            <div><h3>Plans architecturaux</h3>
+              <p>Lecture et préparation de plans selon le niveau de formation acquis.</p></div>
+            <span class="skill-symbol" aria-hidden="true">▤</span>
+          </article>
+          <article class="skill-item">
+            <span class="skill-index">03</span>
+            <div><h3>Modélisation 3D</h3>
+              <p>Représentation volumétrique et visualisation des intentions spatiales.</p></div>
+            <span class="skill-symbol" aria-hidden="true">◇</span>
+          </article>
+          <article class="skill-item">
+            <span class="skill-index">04</span>
+            <div><h3>Dessin technique</h3>
+              <p>Précision graphique, cotation et compréhension des documents techniques.</p></div>
+            <span class="skill-symbol" aria-hidden="true">⌗</span>
+          </article>
+          <article class="skill-item">
+            <span class="skill-index">05</span>
+            <div><h3>Aménagement intérieur</h3>
+              <p>Réflexion sur les usages, la circulation, la lumière et les matériaux.</p></div>
+            <span class="skill-symbol" aria-hidden="true">□</span>
+          </article>
+          <article class="skill-item">
+            <span class="skill-index">06</span>
+            <div><h3>Construction et matériaux</h3>
+              <p>Connaissances à préciser selon les cours et expériences pratiques.</p></div>
+            <span class="skill-symbol" aria-hidden="true">▥</span>
+          </article>
+        </div>
+
+        <div class="software-panel">
+          <p class="eyebrow">OUTILS NUMÉRIQUES</p>
+          <h3>Logiciels & environnement de travail</h3>
+          <p>Indiquez uniquement les logiciels que vous utilisez réellement.</p>
+          <div class="software-list">
+            <span>AutoCAD — Bon</span>
+            <span>Revit —Bon</span>
+            <span>SketchUp — Bon</span>
+            <span>ArchiCAD — Bon</span>
+            <span>Lumion — Bon</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Méthodologie -->
+    <section class="process section-padding" id="methodologie">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">04 — MÉTHODOLOGIE</p>
+          <h2>Une démarche <span>structurée.</span></h2>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-step">
+            <span class="process-number">01</span>
+            <div class="process-icon" aria-hidden="true">⌕</div>
+            <h3>Comprendre</h3>
+            <p>Écouter le client, définir les usages, les objectifs et le budget.</p>
+          </article>
+          <article class="process-step">
+            <span class="process-number">02</span>
+            <div class="process-icon" aria-hidden="true">⌖</div>
+            <h3>Analyser</h3>
+            <p>Étudier le site, son environnement et les contraintes du projet.</p>
+          </article>
+          <article class="process-step">
+            <span class="process-number">03</span>
+            <div class="process-icon" aria-hidden="true">◇</div>
+            <h3>Concevoir</h3>
+            <p>Développer les volumes, les plans et les intentions visuelles.</p>
+          </article>
+          <article class="process-step">
+            <span class="process-number">04</span>
+            <div class="process-icon" aria-hidden="true">▤</div>
+            <h3>Présenter</h3>
+            <p>Organiser les documents et expliquer clairement la proposition.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section-padding" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">05 — CONTACT</p>
+          <h2>Construisons<br>quelque chose <span>de durable.</span></h2>
+          <p>
+            Pour un stage, une opportunité professionnelle ou une collaboration,
+            vous pouvez me contacter par e-mail ou par téléphone.
+          </p>
+
+          <div class="contact-details">
+            <div><span>E-MAIL</span>
+              <a href="mailto:votre.email@example.com">architectejeanlouislamoujll611@gmail.com</a></div>
+            <div><span>TÉLÉPHONE</span>
+              <a href="tel:+224000000000">+224 611 63 64 29</a></div>
+            <div><span>LOCALISATION</span><p>Conakry,Guinée</p></div>
+          </div>
+
+          <!-- Remplacer le numéro par le numéro WhatsApp au format international -->
+          <a class="whatsapp-link" href="https://wa.me/224661171412" target="_blank" rel="noopener noreferrer">
+            Contacter sur WhatsApp ↗
+          </a>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <p class="form-heading">Envoyez un message</p>
+          <p class="form-note">
+            Aucune de vos de informations personnels ne sera stocker sur ce site.
+          </p>
+
+          <label for="name">Nom complet</label>
+          <input id="name" name="name" type="text" autocomplete="name" placeholder="Votre nom" required>
+
+          <label for="email">Adresse e-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.com" required>
+
+          <label for="subject">Objet</label>
+          <input id="subject" name="subject" type="text" placeholder="Objet de votre demande" required>
+
+          <label for="message">Votre message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Parlez-moi de votre projet..." required></textarea>
+
+          <button class="button button-dark submit-button" type="submit">
+            Préparer le message <span>↗</span>
+          </button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="footer">
+    <div class="container footer-top">
+      <a class="logo footer-logo" href="#">
+        <span class="logo-mark">A<span>.</span></span>
+        <span class="logo-text">ARCHITECTURE<small>PORTFOLIO 2026</small></span>
+      </a>
+      <p>Penser l’espace. Dessiner demain.</p>
+      <a class="back-top" href="#">Retour en haut ↑</a>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 jean louis lamou— Portfolio d’architecture</span>
+      <div>
+        <a href="#projets">Projets</a>
+        <a href="#competences">Compétences</a>
+        <a href="#contact">Contact</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
